@@ -11,3 +11,5 @@
 [Elastigirl](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Elastigirl)
 
 [Frozone](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Frozone)
+
+[Gamma Jack](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Gamma-Jack)
