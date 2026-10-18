@@ -15,3 +15,5 @@ Fire Resistant: No
 Related Information:
 
 Cosmetic cape worn in the curios back slot.
+
+Colorable through the custom gui
