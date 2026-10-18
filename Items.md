@@ -39,3 +39,5 @@
 [Syndrome's Remote](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Syndrome's-Remote)
 
 [Cape](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Cape)
+
+[Raven's Cape](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Raven's-Cape)
