@@ -1,0 +1,1 @@
+[Black Adam](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Black-Adam)
