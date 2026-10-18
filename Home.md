@@ -7,4 +7,6 @@ Below will be everything you need to know about the addon and what it offers!
 
 [Main Powers](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Main-Powers)
 
+[Secondary Powers](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Secondary-Powers)
+
 [Items](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Items)
