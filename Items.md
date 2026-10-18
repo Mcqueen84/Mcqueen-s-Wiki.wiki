@@ -7,3 +7,5 @@
 [Gum Tube](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Gum-Tube)
 
 [Evil Morty's eyepatch](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Evil-Morty's-Eyepatch)
+
+[Rick's Portal gun](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Rick's-Portal-Gun)
