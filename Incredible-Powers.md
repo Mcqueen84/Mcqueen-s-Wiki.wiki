@@ -15,3 +15,5 @@
 [Gamma Jack](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Gamma-Jack)
 
 [Gazerbeam](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Gazerbeam)
+
+[He-Lectrix](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/He%E2%80%90Lectrix)
