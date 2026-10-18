@@ -1,6 +1,36 @@
 
 <img width="1024" height="749" alt="image" src="https://github.com/user-attachments/assets/6f021123-62ff-453e-b862-9ddc276a94ef" />
 
-This power is active while holding the Vibranium Shield (crafted from vibranium and titanium)
+Craft it at the crafting table.
 
-Once crafted you are able to throw it and watch it return to your hand or use it as a normal shield, the shield is unbreakable.
+Crafting:
+
+Crafting table (shaped):
+
+| Vibranium Ingot | Vibranium Ingot | Vibranium Ingot |
+| Vibranium Ingot | Titanium Ingot  | Vibranium Ingot |
+| Vibranium Ingot | Vibranium Ingot | Vibranium Ingot |
+
+Stats:
+
+Rarity: Epic
+
+Max Stack Size: 1
+
+Tier: Netherite
+
+Base Attack Damage: 3
+
+Attack Speed: -2.8
+
+Fire Resistant: Yes
+
+Main Abilities:
+
+Raise it to block incoming damage.
+
+Crouch + Left Click: throw the shield.
+
+Related Information:
+
+In-game tooltip: Captain America's shield. Raise it to block incoming damage. / Crouch + Left Click to throw it.
