@@ -69,3 +69,5 @@ Projectile (Arrow) Immunity
 Fall Damage Immunity
 
 Can mine blocks with bare hands
+
+This power can save you from death under certain conditions.
