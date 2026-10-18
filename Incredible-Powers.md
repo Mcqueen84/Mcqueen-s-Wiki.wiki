@@ -17,3 +17,5 @@
 [Gazerbeam](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Gazerbeam)
 
 [He-Lectrix](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/He%E2%80%90Lectrix)
+
+[Hypershock](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Hypershock)
