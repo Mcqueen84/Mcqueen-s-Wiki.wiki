@@ -27,3 +27,5 @@
 [Mr Incredible](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Mr-Incredible)
 
 [Phylange](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Phylange)
+
+[Stratogale](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Stratogale)
