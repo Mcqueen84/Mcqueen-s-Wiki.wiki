@@ -73,3 +73,5 @@ Fire Damage Immunity
 Can mine blocks with bare hands
 
 Changes the player's size
+
+This power can save you from death under certain conditions.
