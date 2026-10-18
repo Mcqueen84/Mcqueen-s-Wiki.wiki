@@ -29,7 +29,7 @@ Attack Knockback: +8
 Main Abilities:
 
 
-Slot 1: "Lightning Blast" - Blast golden lightning from your hands. (Hold)
+Slot 1: "Lightning Blast" - Blast blue lightning from your hands. (Hold)
 
 Slot 2: "Rapid Punches" - Hold to unleash a blur of strikes. (Hold)
 
