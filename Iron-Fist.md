@@ -29,3 +29,19 @@ Slot 1: "Chi Blast" - Blast yellow chi energy from both hands. (Hold)
 Slot 2: "Iron Fist" - Toggle Iron Fist. Right hand glows and melee deals +6 damage. (Press)
 
 Slot 3: "Rapid Punch" - Hold to unleash a blur of strikes. Drains chi. (Hold)
+
+Skill Tree:
+
+Chi Blast (10 levels) - Unlock the ability to blast chi energy from both hands.
+
+Rapid Punch (12 levels) - Unleash a flurry of rapid punches with both hands.
+
+Explosive Punch (20 levels) - Channel your chi into a devastating punch that explodes on impact, knocking back and damaging enemies.
+
+**Related Information:**
+
+**This power replaces any other power you have; only one power can be held at a time.**
+
+Can mine blocks with bare hands
+
+Energy bars: Iron Fist Chi (max 600)
