@@ -4,3 +4,5 @@
 Welcome to the official wiki for Mcqueen's Heropack! 
 
 Below will be everything you need to know about the addon and what it offers!
+
+[Main Powers](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Main-Powers)
