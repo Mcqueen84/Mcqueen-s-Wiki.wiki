@@ -1,3 +1,5 @@
 [Compound V Supes](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Compound-V)
 
 [Genetic Powers](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Genetic-Powers)
+
+[Henry Hart](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Henry-Hart)
