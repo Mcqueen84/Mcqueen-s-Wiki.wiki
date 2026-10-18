@@ -18,6 +18,4 @@ Base Attack Damage: +10
 
 Related Information:
 
-This power replaces any other power you have; only one power can be held at a time.
-
 Can mine blocks with bare hands
