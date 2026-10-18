@@ -40,4 +40,6 @@ This power has the following passives:
 
 Fall Damage Immunity
 
+Going into the nether will nullify your powers
+
 Energy bars: Frozone Water (max 400)
