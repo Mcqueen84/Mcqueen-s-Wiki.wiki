@@ -4,10 +4,6 @@
 
 This item is active while wearing the Hypershock Jetpack on your back (crafted from titanium and vibranium circuits). It needs RF energy (Mekanism compatible).
 
-Stats (fully upgraded):
-
-Maximum Health: 20
-
-Flight Speed: Base
+Stats (fully upgraded):N/A
 
 **Related Information:**
