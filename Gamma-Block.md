@@ -16,4 +16,17 @@ Tool Required: None
 
 Drops: Nothing
 
-Coming into the vicinity of this block will infect you with Gamma Radiation if you do not have a radiation immune power or if you are not already a gamma mutate.
+Main Abilities:
+
+**Passive **
+(Gamma Poisoning) 
+
+standing near the block gives the Gamma Poisoning effect. 
+
+After 30 seconds you transform into She-Hulk (60%), Hulk (75% of the remainder) or Red Hulk.
+
+**Related Information:**
+
+See the Hulk, She-Hulk and Red Hulk pages.
+
+Players who already hold certain radiation proof or gamma mutate powers are skipped.
