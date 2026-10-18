@@ -1,10 +1,7 @@
 
 This power is active while holding the Morty Portal Gun (crafted using Morty's Portal Fluid, titanium and a vibranium circuit)
 
-Stats (fully upgraded):
-
-Maximum Health: 20
-Flight Speed: N / A
+Stats (fully upgraded):N/A
 
 Main Abilities:
 
