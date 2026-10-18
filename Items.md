@@ -25,3 +25,5 @@
 [Raven's Spellbook](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Raven's-Spellbook)
 
 [A Frozen Heart](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/A-Frozen-Heart)
+
+[The Wizard's Book](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/The-Wizard's-book)
