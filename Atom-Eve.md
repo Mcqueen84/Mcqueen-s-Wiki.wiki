@@ -42,5 +42,7 @@ Resurrection (30 levels) - At half a heart, everything you are wearing burns awa
 
 Flight
 
+Ressurection from death
+
 **This power replaces any other power you have; only one power can be held at a time.**
 
