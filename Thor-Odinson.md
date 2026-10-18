@@ -2,7 +2,7 @@
 <img width="64" height="64" alt="67 ThrowMjolnir" src="https://github.com/user-attachments/assets/744a35a6-23c1-4182-8537-3fc2d1010add" />
 
 
-The "Thor Odinson" power is obtained by lifting Mjolnir out of the stone at a Mjolnir Crash Site (a structure that generates in the world). Only the first player to try it is judged worthy; everyone else hears "You are not worthy." and Black Adam's greed always deems him unworthy. It can also be injected from the Thor DNA syringe.
+The "Thor Odinson" power is obtained by lifting Mjolnir out of the stone at a Mjolnir Crash Site (a structure that generates in the world). Only the first player to try it is judged worthy; everyone else trying to lift a claimed hammer sees "You are not worthy." and Black Adam's greed always deems him unworthy. It can also be injected from the Thor DNA syringe.
 
 Stats (fully upgraded):
 
@@ -79,5 +79,7 @@ Projectile (Arrow) Immunity
 Radiation Immunity(Alex Caves, Mekanism, Gamma Radiation)
 
 Can mine blocks with bare hands
+
+Black Adam is the only power unable to lift Mjolnir
 
 Energy bars: Thunder Energy (max 400)
