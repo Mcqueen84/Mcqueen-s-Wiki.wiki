@@ -29,3 +29,5 @@
 [Phylange](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Phylange)
 
 [Stratogale](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Stratogale)
+
+[Syndrome](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Syndrome)
