@@ -29,3 +29,5 @@
 [The Wizard's Book](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/The-Wizard's-book)
 
 [Wonder Woman's Totem](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Wonder-Woman's-totem)
+
+[Mjolnir](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Mjolnir)
