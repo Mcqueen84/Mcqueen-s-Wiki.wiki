@@ -7,9 +7,13 @@ The "Atom Eve" power is obtained by consuming a "Genetic Sample" (crafted shapel
 Stats (fully upgraded):
 
 Maximum Health: 30
+
 Armor Rating: 15
+
 Base Attack Damage: 7
+
 Maximum Healing / Second: 2 HP / 4 Seconds
+
 Flight Speed: Unlockable (scales with flight level)
 
 Skill Tree:
