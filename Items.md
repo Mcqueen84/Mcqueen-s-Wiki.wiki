@@ -11,3 +11,5 @@
 [Rick's Portal gun](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Rick's-Portal-Gun)
 
 [Uru Ingot](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Uru-Ingot)
+
+[Compound V](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Compound-V)
