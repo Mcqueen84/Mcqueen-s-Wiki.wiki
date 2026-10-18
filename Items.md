@@ -37,3 +37,5 @@
 [Wonder Woman's Bracelets](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Wonder-Woman's-Bracelets)
 
 [Syndrome's Remote](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Syndrome's-Remote)
+
+[Cape](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Cape)
