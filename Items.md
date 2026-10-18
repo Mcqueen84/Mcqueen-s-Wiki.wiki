@@ -19,3 +19,5 @@
 [Venom](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Venom)
 
 [Genetic Sample](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Genetic-Sample)
+
+[Metroman's hair strand](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Metroman's-hair-strand)
