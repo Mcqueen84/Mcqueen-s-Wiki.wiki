@@ -7,3 +7,5 @@
 [Gamma Mutates](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Gamma-Mutates)
 
 [Incredible Powers](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Incredible-Powers)
+
+[Magic Users](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Magic-Users)
