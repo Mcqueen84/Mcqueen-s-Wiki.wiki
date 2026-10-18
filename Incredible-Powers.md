@@ -13,3 +13,5 @@
 [Frozone](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Frozone)
 
 [Gamma Jack](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Gamma-Jack)
+
+[Gazerbeam](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Gazerbeam)
