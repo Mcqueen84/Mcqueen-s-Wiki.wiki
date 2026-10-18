@@ -11,3 +11,5 @@
 [Magic Users](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Magic-Users)
 
 [Meta-Humans](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Meta%E2%80%90humans)
+
+[V-1 Supes](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/V%E2%80%901-Supes)
