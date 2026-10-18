@@ -11,12 +11,13 @@ Flight Speed: N / A
 
 Main Abilities:
 
-Slot 2: "Ice Projectile" - Fire a shard of ice. (Press)
-Slot 3: "Toggle Ice Skates" - Press to turn Frozone's extra speed on or off.
-Slot 4: "Snowfall" - Snow falls around you for 10 seconds. Cosmetic - it never settles. (Press; 15 seconds cooldown)
-Slot 5: "Absolute Zero" - A freezing burst: 12 damage within 12 blocks, then snow for 8 seconds. (Press; 15 seconds cooldown)
-Slot 1: "Hard Landing" - Immune to fall damage
-Slot 1: "Ice Skates" - Frozone can move faster on ice
+Slot 1: "Ice Projectile" - Fire a shard of ice. (Press)
+
+Slot 2: "Absolute Zero" - A freezing burst: 12 damage within 12 blocks, then snow for 8 seconds. (Press; 15 seconds cooldown)
+
+Slot 3: "Snowfall" - Snow falls around you for 10 seconds. Cosmetic - it never settles. (Press; 15 seconds cooldown)
+
+Slot 4: "Ice Skates" - Frozone can move faster on ice
 
 Skill Tree:
 
