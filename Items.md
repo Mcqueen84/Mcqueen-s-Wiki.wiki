@@ -33,3 +33,5 @@
 [Mjolnir](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Mjolnir)
 
 [Soldier Boy's Shield](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Soldier-Boy's-Shield)
+
+[Wonder Woman's Bracelets](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Wonder-Woman's-Bracelets)
