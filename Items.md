@@ -41,3 +41,5 @@
 [Cape](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Cape)
 
 [Raven's Cape](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Raven's-Cape)
+
+[Raven's Hood](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Raven's-Hood)
