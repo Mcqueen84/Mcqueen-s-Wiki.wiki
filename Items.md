@@ -27,3 +27,5 @@
 [A Frozen Heart](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/A-Frozen-Heart)
 
 [The Wizard's Book](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/The-Wizard's-book)
+
+[Wonder Woman's Totem](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Wonder-Woman's-totem)
