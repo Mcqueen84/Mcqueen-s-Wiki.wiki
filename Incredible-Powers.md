@@ -9,3 +9,5 @@
 [Dynaguy](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Dynaguy)
 
 [Elastigirl](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Elastigirl)
+
+[Frozone](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Frozone)
