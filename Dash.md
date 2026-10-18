@@ -32,5 +32,7 @@ Time Stop (20 levels) - Unlock the power to freeze time for 8 seconds.
 **This power replaces any other power you have; only one power can be held at a time.**
 
 **This power has the following passives:**
+
 Fall Damage Immunity
-Can walk on water
+
+Can run on water
