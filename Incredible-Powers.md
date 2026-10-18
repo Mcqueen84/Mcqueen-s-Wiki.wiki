@@ -21,3 +21,5 @@
 [Hypershock](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Hypershock)
 
 [Jack Of All-Trades](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Jack-Of-All%E2%80%90Trades)
+
+[Metaman](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Metaman)
