@@ -2,7 +2,7 @@
 <img width="287" height="386" alt="image" src="https://github.com/user-attachments/assets/ee022c62-431d-48be-adec-c7e19d87417c" />
 
 
-This power is active while holding the Rick Portal Gun (crafted using Portal Fluid).
+This power is active while holding the Rick Portal Gun (crafted using Portal Fluid, Titanium, redstone and a vibranium circuit.)
 
 Stats (fully upgraded):
 
