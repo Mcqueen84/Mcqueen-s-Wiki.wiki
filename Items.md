@@ -21,3 +21,5 @@
 [Genetic Sample](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Genetic-Sample)
 
 [Metroman's hair strand](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Metroman's-hair-strand)
+
+[Raven's Spellbook](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Raven's-Spellbook)
