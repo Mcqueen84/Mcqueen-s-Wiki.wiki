@@ -3,3 +3,5 @@
 [Evil Morty's Portal gun](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Evil-Morty's-Portal-Gun)
 
 [Hypershock's Jetpack](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Hypershock's-Jetpack)
+
+[Gum Tube](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Gum-Tube)
