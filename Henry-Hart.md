@@ -7,6 +7,7 @@ The "Henry Hart" power is obtained by injecting the Henry DNA syringe (crafted: 
 Stats (fully upgraded):
 
 Maximum Health: 20
+
 Flight Speed: N / A
 
 Main Abilities:
