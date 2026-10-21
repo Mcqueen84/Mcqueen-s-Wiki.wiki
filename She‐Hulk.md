@@ -18,7 +18,7 @@ Armor Rating: +16
 
 Armor Toughness: +10
 
-Base Attack Damage: +89
+Base Attack Damage: +20
 
 Step Height: +0.6
 
