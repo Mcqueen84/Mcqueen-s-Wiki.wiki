@@ -11,3 +11,5 @@ Fire Resistant: Yes
 Main Abilities:
 
 Right-click: grants the Wonder Woman power.
+
+Wonder Woman's Syringe can also be crafted with an uru ingot and netherite template in a smithing table.
