@@ -28,6 +28,11 @@ Heat Vision (25 levels) - Fire searing beams from your eyes (hold the power key)
 
 Super Sonic Clap (30 levels) - Clap your hands together with monstrous strength to send out a shockwave that hurls back anything in front of you. 10 damage.
 
+X-Ray Vision-See entities through walls
+
+Devastating Punch-channel your strength into a strong punch
+
+Rapid Punches-Punch rapidly to disorient your targets.
 **Related Information:**
 
 **This power replaces any other power you have; only one power can be held at a time.**
