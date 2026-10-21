@@ -30,6 +30,10 @@ Supe Abilities (starting ability) - Unlock Soldier Boy's chest blast.
 
 Power Blast (30 levels) - HOLD the power key for 5 seconds to charge, then unleash a massive beam from your chest. It passes through blocks, and any Supe from this addon it touches loses their powers instantly.
 
+Enhanced Punch
+
+Leap
+
 **Related Information:**
 
 **This power replaces any other power you have; only one power can be held at a time.**
