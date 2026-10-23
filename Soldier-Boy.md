@@ -8,9 +8,9 @@ Stats (fully upgraded):
 
 Maximum Health: 38
 
-Armor Rating: 2
+Armor Rating: 12
 
-Armor Toughness: 12
+Armor Toughness: 24
 
 Base Attack Damage: 17
 
