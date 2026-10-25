@@ -46,6 +46,8 @@ Heat Vision (10 levels) - Unlock heat vision.
 
 Heat Vision: Output III (10 levels) - Unlock the third (maximum) heat vision output level.
 
+Frost Breath: Output I-III - Freezes and pushes back nearby entities
+
 Destructive Flight (40 levels) - By flying at full speed, destroy anything in your path.
 
 Time Stop (40 levels) - Freeze time for 8 seconds. All nearby entities are completely frozen.
