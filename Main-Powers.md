@@ -15,3 +15,5 @@
 [V-1 Supes](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/V%E2%80%901-Supes)
 
 [Super Soldiers](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Super-Soldiers)
+
+[Speedsters](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Speedsters)
