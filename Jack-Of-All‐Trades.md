@@ -19,6 +19,8 @@ Slot 3: "Water Form" - Press to turn into water, press again to change back. (Pr
 
 Slot 4: "Metal Form" - Press to turn into metal, press again to change back. (Press)
 
+Slot 5: "Ability wheel" - Here you can choose from size manipulation, dimension hopping and clone creation.
+
 Skill Tree:
 
 Green Heat Vision (5 levels) - Fire beams of green energy from your eyes, setting targets on fire.
