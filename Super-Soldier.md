@@ -21,7 +21,9 @@ Flight Speed: N / A
 
 Main Abilities:
 
-Slot 1: "Leap" - Leap forward in the direction you are facing. (Press; 3 seconds cooldown)
+Slot 1: Enhanced Punch (starting ability) - Punch a target within range, knocking them back. Increasing your Strength skill tree increases the damage
+
+Slot 2:"Leap" - Leap forward in the direction you are facing. (Press; 3 seconds cooldown)
 
 Skill Tree:
 
