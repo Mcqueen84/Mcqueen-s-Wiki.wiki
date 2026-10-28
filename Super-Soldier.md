@@ -1,5 +1,6 @@
 
-<img width="64" height="64" alt="captainamerica_chestplate" src="https://github.com/user-attachments/assets/09775f40-cc55-4a29-aa74-974615d215f8" />
+<img width="32" height="32" alt="super_soldier_main power icon" src="https://github.com/user-attachments/assets/aaa54f3e-004c-40f8-aab4-9c1cfddaca92" />
+
 
 
 The "Super Soldier" power is obtained by injecting a Super Soldier Serum (crafted shapeless: Golden Apple, Potion and an Empty Syringe, which produces the Super Soldier DNA syringe).
