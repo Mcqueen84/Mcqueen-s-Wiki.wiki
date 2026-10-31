@@ -1,5 +1,6 @@
 
-<img width="64" height="64" alt="wizards_book" src="https://github.com/user-attachments/assets/c469bf54-d7aa-4c5e-b388-a1631879e0e2" />
+<img width="32" height="32" alt="empower_shazam" src="https://github.com/user-attachments/assets/6107696c-3b39-4b2c-88f9-355c3c372293" />
+
 
 
 The "Shazam" power is obtained by using The Wizard's Book, which has a 50% chance of granting Shazam and a 50% chance of granting Black Adam. The book can be bought from a Wandering Trader for 64 Emeralds and a Nether Star (one use). It can also be injected from the Shazam DNA syringe.
