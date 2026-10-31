@@ -12,8 +12,6 @@
 
 [Meta-Humans](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Meta%E2%80%90humans)
 
-[V-1 Supes](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/V%E2%80%901-Supes)
+[V-1 Supes](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/V%E2%80%901-Supes)''
 
 [Super Soldiers](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Super-Soldiers)
-
-[Speedsters](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Speedsters)
