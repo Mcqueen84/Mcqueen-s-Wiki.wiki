@@ -29,3 +29,5 @@ Related Information:
 In-game tooltip: The enchanted hammer of Thor Odinson. Only the worthy may wield it.
 
 Netherite-tier axe.
+
+Killing 20 Villagers will deem you unworthy of Mjolnir, you will have to kill monsters to get it back.
