@@ -1,9 +1,9 @@
 
-<img width="64" height="64" alt="scourge_virus" src="https://github.com/user-attachments/assets/3b58ab1c-a354-4596-aa44-3dcf79b7a117" />
+<img width="32" height="32" alt="scourge_virus" src="https://github.com/user-attachments/assets/3b58ab1c-a354-4596-aa44-3dcf79b7a117" />
 
-<img width="64" height="64" alt="scourge_virus_vial" src="https://github.com/user-attachments/assets/f0d89ebb-f45f-40e0-88ab-970a12d4376a" />
+<img width="32" height="32" alt="scourge_virus_vial" src="https://github.com/user-attachments/assets/f0d89ebb-f45f-40e0-88ab-970a12d4376a" />
 
-<img width="64" height="64" alt="splash_scourge_virus" src="https://github.com/user-attachments/assets/7115e1c3-6457-4faf-bb6d-bd00d2a8d0af" />
+<img width="32" height="32" alt="splash_scourge_virus" src="https://github.com/user-attachments/assets/7115e1c3-6457-4faf-bb6d-bd00d2a8d0af" />
 
 The Scourge Virus is a virus that only affects Viltrumites. 
 
