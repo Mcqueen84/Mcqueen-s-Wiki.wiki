@@ -86,6 +86,7 @@ Gun Immunity (only with TACZ installed)
 
 Ad Astra Breathing
 
+Can mine blocks with bare hands
 
 Aging: Survive a full Minecraft day without dying and your age goes up by 1, to a maximum of 60. Every year of age adds a little health, armor and attack damage. Dying sets your age back to 0. Your age is shown in the top right of the power screen.
 {Change your age with /McQueen.Age set|add|remove <number>, or /scoreboard players set @s mcq.age.human <number>}
