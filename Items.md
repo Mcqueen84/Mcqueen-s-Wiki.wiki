@@ -51,3 +51,5 @@
 [Evil Morty's Portal Fluid](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Evil-Morty's-Portal-Fluid)
 
 [Speedster Chemicals](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Speedster-Chemicals)
+
+[Scourge Virus](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/The-Scourge-Virus)
