@@ -94,7 +94,7 @@ Aging: Survive a full Minecraft day without dying and your age goes up by 1, to 
 
 Disorientation: Being hit by a Thunder Clap gives a Viltrumite 20 seconds of Disorientation (Nausea and Blindness), locking all of their abilities and their flight.
 
-Scourge Virus: Being infected by the Scourge Virus strips away all of your powers for 1 minute. See the Scourge Virus page.
+Scourge Virus: Being infected by the Scourge Virus strips away all of your powers for 1 minute. See the [Scourge Virus Page](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/The-Scourge-Virus)
 When hovering in place, your arms are crossed.
 
 Gaining this power grants the advancement "All is ours."
