@@ -1,3 +1,7 @@
+
+<img width="32" height="32" alt="speedforce_emblem" src="https://github.com/user-attachments/assets/b13d665c-2e90-4060-9538-4207339889aa" />
+
+
 The "Positive Speedforce" power is obtained by drinking Speedster Chemicals and being struck by lightning within 15 seconds (a 50% chance of Positive Speedforce or Negative Speedforce), or by injecting a Positive Speedforce DNA syringe.
 
 Stats:
