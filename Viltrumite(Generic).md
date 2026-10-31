@@ -98,3 +98,5 @@ Scourge Virus: Being infected by the Scourge Virus strips away all of your power
 When hovering in place, your arms are crossed.
 
 Gaining this power grants the advancement "All is ours."
+
+Can mine blocks with bare hands
