@@ -1,5 +1,6 @@
 
-<img width="64" height="64" alt="wizards_book" src="https://github.com/user-attachments/assets/328f7526-474d-447c-af63-bcc354e1e27f" />
+<img width="32" height="32" alt="empower_adam" src="https://github.com/user-attachments/assets/0293cbdc-33fe-495a-8157-1f24a2968e34" />
+
 
 
 The "Black Adam" power is obtained by using The Wizard's Book, which has a 50% chance of granting Black Adam and a 50% chance of granting Shazam. The book can be bought from a Wandering Trader for 64 Emeralds and a Nether Star (one use). Black Adam can't lift Mjolnir. It can also be injected from the Black Adam DNA syringe.
