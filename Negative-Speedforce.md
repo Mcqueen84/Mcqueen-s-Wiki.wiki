@@ -1,4 +1,6 @@
-Negative Speedforce
+
+<img width="32" height="32" alt="negative_speedforce_emblem" src="https://github.com/user-attachments/assets/d3fb12f7-a789-41ef-914e-9cb67c243a7d" />
+
 
 The "Negative Speedforce" power is obtained by drinking Speedster Chemicals and being struck by lightning within 15 seconds (a 50% chance of Negative Speedforce or Positive Speedforce), or by injecting a Negative Speedforce DNA syringe.
 
