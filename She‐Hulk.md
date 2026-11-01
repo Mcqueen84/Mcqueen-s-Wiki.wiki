@@ -1,5 +1,6 @@
 
-<img width="64" height="64" alt="LeapSheHulk" src="https://github.com/user-attachments/assets/2a3e37db-011b-4e96-8e6a-89862486f6fb" />
+<img width="64" height="64" alt="IconSheHulk" src="https://github.com/user-attachments/assets/929300ba-f518-42b4-afd3-8db389a06e02" />
+
 
 
 The "She-Hulk" power is obtained by standing near a Gamma Block. Exposure gives the Gamma Poisoning effect and starts a 30 second countdown; when it ends you transform into one of the gamma variants: 60% chance She-Hulk, otherwise 75% chance Hulk, otherwise Red Hulk. The power can also be injected from its DNA syringe.
