@@ -1,5 +1,6 @@
 
-<img width="64" height="64" alt="v_1" src="https://github.com/user-attachments/assets/4452bbf6-2238-4536-951d-4f935421dea7" />
+<img width="64" height="64" alt="IconSoldierBoy" src="https://github.com/user-attachments/assets/f613101a-6154-4cdb-bdf5-77b4640197bc" />
+
 
 
 The "V-1(Soldier Boy)" power is obtained by consuming V-1 (crafted: 4 Netherite Ingots, 2 Nether Stars, 2 Dragon's Breath, Glass Bottle), which grants either Soldier Boy or Stormfront at random. It can also be injected from the Soldier Boy DNA syringe.
