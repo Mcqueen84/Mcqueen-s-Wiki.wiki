@@ -1,5 +1,6 @@
 
-<img width="64" height="64" alt="syringe_henry_dna" src="https://github.com/user-attachments/assets/e2c47198-b3f3-4289-bac3-9308ba24fa26" />
+<img width="64" height="64" alt="IconKidDanger" src="https://github.com/user-attachments/assets/32e3277f-c52c-40ae-b0d8-59c180814d13" />
+
 
 
 The "Henry Hart" power is obtained by injecting the Henry DNA syringe (crafted: 4 Fermented Spider Eyes in the corners, 4 Sugar, 1 Shield in the centre). An Empty Syringe can draw the power back out. Gaining it unlocks the advancement Feels Goood!.
