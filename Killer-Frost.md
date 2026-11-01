@@ -1,5 +1,6 @@
 
-<img width="64" height="64" alt="killerfrost_chestplate" src="https://github.com/user-attachments/assets/9443a75c-4532-4319-a1b8-fcbbc68c5b3c" />
+<img width="64" height="64" alt="IconKillerFrost" src="https://github.com/user-attachments/assets/f76d1555-f36d-42e2-a9e0-8be0f91d90a8" />
+
 
 
 The "Killer Frost" power is obtained by right-clicking a Killer Frost Ice Shard, which has a 10% chance to drop whenever any block of ice is broken. It can also be injected from the Killer Frost DNA syringe.
