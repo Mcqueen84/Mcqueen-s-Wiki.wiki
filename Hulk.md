@@ -1,5 +1,6 @@
 
-<img width="64" height="64" alt="SuperPunchHulk" src="https://github.com/user-attachments/assets/48ada33a-343e-4369-ad80-52142385ad2c" />
+<img width="64" height="64" alt="IconHulk" src="https://github.com/user-attachments/assets/7793ff34-ab2b-430f-b0c4-6cb93955111c" />
+
 
 
 The "Hulk" power is obtained by standing near a Gamma Block. Exposure gives the Gamma Poisoning effect and starts a 30 second countdown; when it ends you transform into one of the gamma variants: 60% chance She-Hulk, otherwise 75% chance Hulk, otherwise Red Hulk. The power can also be injected from its DNA syringe.
