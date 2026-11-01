@@ -1,5 +1,6 @@
 
-<img width="64" height="64" alt="metroman_icon" src="https://github.com/user-attachments/assets/f435c099-ff8b-4e9c-9550-58b99909d7b4" />
+<img width="64" height="64" alt="IconMetroMan" src="https://github.com/user-attachments/assets/dd5084b1-59ce-4b90-ab2a-66b1b614b636" />
+
 
 
 The "Metroman" power is obtained by consuming a Metroman Hair Strand (crafted: 4 Gold Blocks, 2 Nether Stars, Elytra, 2 Echo Shards). It can also be injected from the Metroman DNA syringe.
