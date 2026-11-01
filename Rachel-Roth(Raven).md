@@ -1,5 +1,6 @@
 
-<img width="64" height="64" alt="raven_dna" src="https://github.com/user-attachments/assets/71de228f-2bd3-42a8-8cf2-293b9f2bfec1" />
+<img width="64" height="64" alt="IconRaven" src="https://github.com/user-attachments/assets/f89c282a-e909-4607-a517-06a5d29f9fb1" />
+
 
 
 The "Raven" power is obtained by consuming Raven's Spellbook (crafted: 4 Obsidian, 4 Ender Eyes, Book and Quill). It can also be injected from the Raven DNA syringe. Raven's Gateways are a second power set that comes with it.
