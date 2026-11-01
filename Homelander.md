@@ -1,5 +1,6 @@
 
-<img width="64" height="64" alt="syringe_supe_dna" src="https://github.com/user-attachments/assets/1c7c3855-0c13-4048-afa9-a3f74970dfe0" />
+<img width="64" height="64" alt="IconHomelander" src="https://github.com/user-attachments/assets/91161ec7-5db5-44a3-8b16-2264d93d4a5c" />
+
 
 
 The "Compound V (Homelander)" power is obtained by consuming Compound V (crafted: 4 Diamonds, Golden Apple, 2 Blaze Powder, Glass Bottle, Ghast Tear), which grants one of Homelander, Starlight or A-Train at random. It can also be injected from the Homelander DNA syringe.
