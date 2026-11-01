@@ -1,5 +1,6 @@
 
-<img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/adfcf12c-c2c7-419b-a745-28ccc86a2933" />
+<img width="64" height="64" alt="IconWonderWoman" src="https://github.com/user-attachments/assets/6d0e7ce0-5ce7-43a8-80e3-e2e70b816f72" />
+
 
 
 The "Wonder Woman" power is obtained by right-clicking the Wonder Woman Totem. It can also be injected from the Wonder Woman DNA syringe.
