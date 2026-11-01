@@ -1,5 +1,5 @@
 
-<img width="64" height="64" alt="a_train" src="https://github.com/user-attachments/assets/bb858231-e722-46a6-b978-2673e3bf1017" />
+<img width="64" height="64" alt="IconATrain" src="https://github.com/user-attachments/assets/2da3c84b-5029-4e93-a0b4-89d90481e975" />
 
 
 The "Compound V (A-Train)" power is obtained by consuming Compound V (crafted: 4 Diamonds, Golden Apple, 2 Blaze Powder, Glass Bottle, Ghast Tear), which grants one of Homelander, Starlight or A-Train at random. It can also be injected from the A-Train DNA syringe.
