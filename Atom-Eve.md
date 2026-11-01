@@ -1,5 +1,6 @@
 
-<img width="64" height="64" alt="genetic_sample" src="https://github.com/user-attachments/assets/e39c104e-e1b3-407c-8392-fd2d89f3f024" />
+<img width="64" height="64" alt="IconAtomEve" src="https://github.com/user-attachments/assets/a2b61ade-f2c1-45d6-b908-2fec4bb1812c" />
+
 
 
 The "Atom Eve" power is obtained by consuming a "Genetic Sample" (crafted shapeless from an Enchanted Golden Apple, Totem of Undying and a Potion). There is a 50% chance it grants the power; the sample is used up either way. It can also be injected from the Atom Eve DNA syringe.
