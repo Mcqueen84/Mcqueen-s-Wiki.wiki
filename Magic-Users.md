@@ -5,3 +5,5 @@
 [Rachel Roth(Raven)](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Rachel-Roth(Raven))
 
 [Captain Marvel(Shazam)](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Captain-Marvel-(Shazam))
+
+[Zatanna Zatara](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Zatanna)
