@@ -7,3 +7,5 @@
 [Wonder Woman](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Wonder-Woman)
 
 [Viltrumites](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Viltrumites)
+
+[Kryptoniain](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Kryptonian)
