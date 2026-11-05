@@ -63,3 +63,5 @@
 [Kryptonite Pickaxe](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Kryptonite-Pickaxe)
 
 [Kryptonite Axe](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Kryptonite-Axe)
+
+[Kryptonite Shovel](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Kryptonite-Shovel)
