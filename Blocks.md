@@ -5,3 +5,5 @@
 [Incredible Meteor Core](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Incredible-Meteor-Core)
 
 [Starfire Meteor Core](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Starfire-Meteor-Core)
+
+[Kryptonite Block](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Kryptonite-Block)
