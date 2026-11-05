@@ -61,3 +61,5 @@
 [Kryptonite Sword](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Kryptonite-Sword)
 
 [Kryptonite Pickaxe](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Kryptonite-Pickaxe)
+
+[Kryptonite Axe](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Kryptonite-Axe)
