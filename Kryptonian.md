@@ -98,4 +98,8 @@ Weakness to Magic: you are still vulnerable to magic attacks.
 
 Zatanna, Shazam and Black Adam's Lightning goes through Kryptonian lightning immunity.
 
-Kryptonite Poisoning: carrying kryptonite items, standing within 4 blocks of a Kryptonite Block or bud, or being within 8 blocks of a player holding kryptonite gives you Kryptonite Poisoning. It drains 25 solar energy every tick and removes your +9 starting attack damage. When your solar energy is nearly empty you also get Poison and Slowness. The first time it happens you unlock the advancement A little souvenir from the old hometown.
+Kryptonite Poisoning: carrying kryptonite items, standing within 4 blocks of a Kryptonite Block or bud, or being within 8 blocks of a player holding kryptonite gives you Kryptonite Poisoning. 
+
+It drains 25 solar energy every tick and removes your +9 starting attack damage.
+
+When your solar energy is nearly empty you also get Poison and Slowness.
