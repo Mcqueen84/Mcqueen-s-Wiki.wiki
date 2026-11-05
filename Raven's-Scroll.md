@@ -1,5 +1,6 @@
 
-<img width="64" height="64" alt="raven_dna" src="https://github.com/user-attachments/assets/2766876c-bad6-4bae-b6ce-a716ae1bbd70" />
+<img width="64" height="64" alt="raven_dna" src="https://github.com/user-attachments/assets/e1a6cecc-8a84-4030-86a1-164e963362fd" />
+
 
 
 Craft it at the crafting table.
@@ -9,7 +10,7 @@ Crafting:
 Crafting table (shaped):
 
 | Obsidian      | Ender Eye     | Obsidian      |
-| Ender Eye     | Writable Book | Ender Eye     |
+| Ender Eye     | paper         | Ender Eye     |
 | Obsidian      | Ender Eye     | Obsidian      |
 
 Stats:
@@ -26,4 +27,4 @@ Right-click: grants the Raven power.
 
 Related Information:
 
-In-game tooltip: Raven's Spellbook / Right-click to attune yourself to Raven's dark energy.
+In-game tooltip: Raven's Spellbook / Right-click to attune yourself to dark magic's energy.
