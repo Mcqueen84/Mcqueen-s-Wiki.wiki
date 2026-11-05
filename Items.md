@@ -53,3 +53,5 @@
 [Speedster Chemicals](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Speedster-Chemicals)
 
 [Scourge Virus](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/The-Scourge-Virus)
+
+[Magic Scroll](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Magic-Scroll)
