@@ -57,3 +57,5 @@
 [Magic Scroll](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Magic-Scroll)
 
 [Kryptonite Shard](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Kryptonite-Shard)
+
+[Kryptonite Sword](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Kryptonite-Sword)
