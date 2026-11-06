@@ -7,7 +7,9 @@ The "Elastigirl" power is obtained when an Incredible Meteor Core block (found i
 Stats (fully upgraded):
 
 Maximum Health: 44
+
 Armor Toughness: 2
+
 Flight Speed: N / A
 
 Main Abilities:
