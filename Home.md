@@ -10,3 +10,5 @@ Below will be everything you need to know about the addon and what it offers!
 [Secondary Powers](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Secondary-Powers)
 
 [Items](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Items)
+
+[Blocks](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Blocks)
