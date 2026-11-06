@@ -7,11 +7,17 @@ The "Brick" power is obtained when an Incredible Meteor Core block (found inside
 Stats (fully upgraded):
 
 Maximum Health: 38
+
 Armor Rating: 12
+
 Armor Toughness: 14
+
 Base Attack Damage: 13
+
 Knockback Resistance: +0.425
+
 Attack Knockback: +4
+
 Flight Speed: N / A
 
 Main Abilities:
