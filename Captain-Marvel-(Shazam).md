@@ -10,7 +10,7 @@ Stats (fully upgraded):
 
 Maximum Health: 20
 
-Maximum Healing / Second: 2 HP / 4 Seconds
+Maximum Healing / Second: 4 HP / 1 Second
 
 Flight Speed: Unlockable (scales with flight level)
 
