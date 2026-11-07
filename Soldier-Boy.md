@@ -17,7 +17,7 @@ Base Attack Damage: 17
 
 Knockback Resistance: +0.4
 
-Maximum Healing / Second: 2 HP / 2 Seconds
+Maximum Healing / Second: 3 HP / 1 Seconds
 
 Flight Speed: N / A
 
