@@ -10,7 +10,7 @@ Maximum Health: 34
 
 Armor Rating: 6
 
-Maximum Healing / Second: 2 HP / 2 Seconds
+Maximum Healing / Second: 2.5 HP / 1 Second
 
 Flight Speed: Unlockable (scales with flight level)
 
