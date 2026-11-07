@@ -9,7 +9,7 @@ Stats:
 
 Maximum Health: 34 (+1 for every 30 years of age)
 
-Maximum Healing / Second: About 0.66 HP / Second (with both Enhanced Healing upgrades)
+Maximum Healing / Second: About 3.5 HP / 1 Second (with both Enhanced Healing upgrades)
 
 Armor Rating: 18 (+1 for every 40 years of age)
 
