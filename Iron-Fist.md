@@ -14,7 +14,7 @@ Armor Toughness: 4
 
 Base Attack Damage: 17
 
-Maximum Healing / Second: 2 HP / 4 Seconds
+Maximum Healing / Second: 2 HP / 1 Second
 
 Flight Speed: N / A
 
