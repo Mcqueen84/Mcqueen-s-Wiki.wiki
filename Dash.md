@@ -7,7 +7,9 @@ The "Dash" power is obtained when an Incredible Meteor Core block (found inside 
 Stats (fully upgraded):
 
 Maximum Health: 40
-Maximum Healing / Second: 3 HP / 3 Seconds
+
+Maximum Healing / Second: 3 HP / 1 Second
+
 Flight Speed: N / A
 
 Main Abilities:
