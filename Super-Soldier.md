@@ -15,7 +15,7 @@ Base Attack Damage: 8
 
 Fall Resistance: +25
 
-Maximum Healing / Second: 2 HP / 4 Seconds
+Maximum Healing / Second: 2 HP / 1 Second
 
 Flight Speed: N / A
 
