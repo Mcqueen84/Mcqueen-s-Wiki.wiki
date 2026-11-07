@@ -7,7 +7,7 @@ Stats (fully upgraded, with a full Solar Energy bar):
 
 Maximum Health: 54
 
-Maximum Healing/Second: 4 HP / 2 Seconds
+Maximum Healing/Second: 4 HP / 1 Second
 
 Armor Rating: +30
 
