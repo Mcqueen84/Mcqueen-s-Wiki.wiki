@@ -8,7 +8,9 @@ The "Hulk" power is obtained by standing near a Gamma Block. Exposure gives the 
 Stats (fully upgraded):
 
 Maximum Health: 20
-Maximum Healing / Second: 2 HP / 4 Seconds
+
+Maximum Healing / Second: 4 HP / 1 Seconds
+
 Flight Speed: N / A
 
 Additional stats while transformed:
