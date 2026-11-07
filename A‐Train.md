@@ -10,6 +10,8 @@ Maximum Health: 32
 
 Armor Rating: 6
 
+Maximum Healing: 2.5 HP / 1 Second
+
 Base Attack Damage: 13
 
 Flight Speed: N / A
