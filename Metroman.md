@@ -19,7 +19,7 @@ Step Height: +2
 
 Attack Knockback: +8
 
-Maximum Healing / Second: 1 HP / 1 Seconds
+Maximum Healing / Second: 4 HP / 1 Second
 
 Flight Speed: Unlockable (scales with flight level)
 
