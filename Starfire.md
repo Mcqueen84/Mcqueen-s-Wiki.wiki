@@ -10,6 +10,8 @@ Maximum Health: 32
 
 Armor Rating: 10
 
+Maximum Healing: 4 HP/ 1 second
+
 Armor Toughness: 2
 
 Base Attack Damage: 16
