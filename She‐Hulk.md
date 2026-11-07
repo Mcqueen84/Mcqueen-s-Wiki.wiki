@@ -8,7 +8,9 @@ The "She-Hulk" power is obtained by standing near a Gamma Block. Exposure gives 
 Stats (fully upgraded):
 
 Maximum Health: 20
-Maximum Healing / Second: 1 HP / 1.5 Seconds
+
+Maximum Healing / Second: 2 HP / 2 Seconds
+
 Flight Speed: N / A
 
 Additional stats while transformed:
