@@ -11,6 +11,8 @@ Maximum Health: 34
 
 Armor Toughness: 8
 
+Maximum Healing: 2.5 HP/ 1 second
+
 Base Attack Damage: 12
 
 Flight Speed: Unlockable (scales with flight level)
