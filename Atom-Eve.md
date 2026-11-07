@@ -13,7 +13,7 @@ Armor Rating: 15
 
 Base Attack Damage: 7
 
-Maximum Healing / Second: 2 HP / 4 Seconds
+Maximum Healing / Second: 2 HP / 1 Second
 
 Flight Speed: Unlockable (scales with flight level)
 
