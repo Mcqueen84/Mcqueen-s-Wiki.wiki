@@ -53,7 +53,7 @@ Time Stop (20 levels) - Hold the key for the ability wheel, then stop time for t
 SHAZAM! (30 levels) - Call down the lightning around you to strike your foes, It leaves you mortal for a minute afterwards.
 
 **Related Information:**
-Type "Shazam" in chat to transform.
+Type Or say(if you have simplevc installed) "Shazam" to transform.
 
 
 **This power replaces any other power you have; only one power can be held at a time.**
