@@ -7,11 +7,11 @@ The "V-1(Soldier Boy)" power is obtained by consuming V-1 (crafted: 4 Netherite 
 
 Stats (fully upgraded):
 
-Maximum Health: 38
+Maximum Health: 17
 
-Armor Rating: 12
+Armor Rating: 20
 
-Armor Toughness: 24
+Armor Toughness: 8
 
 Base Attack Damage: 17
 
