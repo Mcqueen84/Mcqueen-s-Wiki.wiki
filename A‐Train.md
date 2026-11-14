@@ -6,13 +6,13 @@ The "Compound V (A-Train)" power is obtained by consuming Compound V (crafted: 4
 
 Stats (fully upgraded):
 
-Maximum Health: 32
+Maximum Health: 24
 
-Armor Rating: 6
+Armor Rating: 22
 
 Maximum Healing: 2.5 HP / 1 Second
 
-Base Attack Damage: 13
+Base Attack Damage: 17
 
 Flight Speed: N / A
 
