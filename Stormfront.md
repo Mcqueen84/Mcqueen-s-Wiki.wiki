@@ -7,9 +7,9 @@ The "V-1(Stormfront)" power is obtained by consuming V-1 (crafted: 4 Netherite I
 
 Stats (fully upgraded):
 
-Maximum Health: 38
+Maximum Health: 24
 
-Armor Rating: 14
+Armor Rating: 22
 
 Base Attack Damage: 17
 
