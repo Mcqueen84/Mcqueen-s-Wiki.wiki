@@ -54,6 +54,8 @@ Time Stop (20 levels) - Hold the key for the wheel, then stop time for ten secon
 
 SHAZAM! (30 levels) - Call down the lightning around you. It leaves you mortal for a minute afterwards.
 
+Divine Transport - Press the key to mark a block, when pressed again you will be teleported there in a bolt of lightning
+
 **Related Information:**
 Type Or say(if you have simplevc installed) "Shazam" to transform.
 
