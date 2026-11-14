@@ -6,9 +6,11 @@ The "Compound V (Starlight)" power is obtained by consuming Compound V (crafted:
 
 Stats (fully upgraded):
 
-Maximum Health: 34
+Maximum Health: 17
 
-Armor Rating: 6
+Armor Rating:22
+
+Attack Damage:17
 
 Maximum Healing / Second: 2.5 HP / 1 Second
 
