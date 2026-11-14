@@ -3,13 +3,13 @@
 
 
 
-The "Compound V (Homelander)" power is obtained by consuming Compound V (crafted: 4 Diamonds, Golden Apple, 2 Blaze Powder, Glass Bottle, Ghast Tear), which grants one of Homelander, Starlight or A-Train at random. It can also be injected from the Homelander DNA syringe.
+The "Compound V (Homelander)" power is obtained by consuming Compound V (crafted: Super solder serum, netherite template, awkward potion in a smithing table which grants one of Homelander, Starlight or A-Train at random. It can also be injected from the Homelander DNA syringe.
 
 Stats (fully upgraded):
 
 Maximum Health: 34
 
-Armor Toughness: 8
+Armor Toughness: 20
 
 Maximum Healing: 2.5 HP/ 1 second
 
