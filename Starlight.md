@@ -2,7 +2,7 @@
 <img width="64" height="64" alt="compound_v" src="https://github.com/user-attachments/assets/425a8a8f-7b72-4eca-a019-582fb32090a0" />
 
 
-The "Compound V (Starlight)" power is obtained by consuming Compound V (crafted: 4 Diamonds, Golden Apple, 2 Blaze Powder, Glass Bottle, Ghast Tear), which grants one of Homelander, Starlight or A-Train at random. It can also be injected from the Starlight DNA syringe.
+The "Compound V (Starlight)" power is obtained by consuming Compound V (crafted:Super solder serum, netherite template, awkward potion in a smithing table), which grants one of Homelander, Starlight or A-Train at random. It can also be injected from the Starlight DNA syringe.
 
 Stats (fully upgraded):
 
