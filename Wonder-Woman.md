@@ -9,13 +9,13 @@ Stats (fully upgraded):
 
 Maximum Health: 56
 
-Armor Rating: 10
+Armor Rating: 30
 
 Maximum Healing: 4 HP/ 1 Second
 
-Armor Toughness: 8
+Armor Toughness: 12
 
-Base Attack Damage: 30
+Base Attack Damage: 60
 
 Jump Power: +1
 
@@ -28,6 +28,16 @@ Flight Speed: Unlockable (scales with flight level)
 Main Abilities:
 
 Slot 1: "Toggle Amazon Swiftness" - Turn the speed on or off. (Press)
+
+Slot 2:Rapid Punches(Delivering speedy punches)
+
+Slot 3:Grab(Seize the person in front of you)
+
+Slot 4:Zeus’s Blessing: press it and a lightning bolt strikes you, then you get Strength II for 2 minutes. The bolt is for show, so it won’t set fires around you. It has a 2-minute cooldown
+
+Slot 5: Block(Must have the bracelets to use this ability)
+
+
 
 Skill Tree:
 
