@@ -2,15 +2,11 @@
 <img width="64" height="64" alt="compound_v" src="https://github.com/user-attachments/assets/8c512e36-f5f0-4e75-84b9-93f1a1fdf05d" />
 
 
-Craft it at the crafting table.
+Craft it at the smithing table
 
 Crafting:
 
-Crafting table (shaped):
-
-| Diamond      | Golden Apple | Diamond      |
-| Blaze Powder | Glass Bottle | Blaze Powder |
-| Diamond      | Ghast Tear   | Diamond      |
+Super solder serum, netherite template, awkward potion in a smithing table
 
 Stats:
 
