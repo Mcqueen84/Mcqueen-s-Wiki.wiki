@@ -71,3 +71,5 @@
 [Nth Template](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Nth-Metal-Template)
 
 [Nth Sword](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Nth-Sword)
+
+[Nth Pickaxe](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Nth-Pickaxe)
