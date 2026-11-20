@@ -75,3 +75,5 @@
 [Nth Pickaxe](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Nth-Pickaxe)
 
 [Nth Axe](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Nth-Axe)
+
+[Nth Shovel](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Nth-Shovel)
