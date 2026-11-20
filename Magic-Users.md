@@ -7,3 +7,5 @@
 [Captain Marvel(Shazam)](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Captain-Marvel-(Shazam))
 
 [Zatanna Zatara](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Zatanna)
+
+[Duplication](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Duplication)
