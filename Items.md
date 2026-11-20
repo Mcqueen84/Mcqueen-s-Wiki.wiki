@@ -65,3 +65,5 @@
 [Kryptonite Shovel](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Kryptonite-Shovel)
 
 [Kryptonite Arrow](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Kryptonite-Arrow)
+
+[Nth Ingot](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Nth-Ingot)
