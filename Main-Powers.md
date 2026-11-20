@@ -17,3 +17,5 @@
 [Super Soldiers](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Super-Soldiers)
 
 [Amazonian](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Wonder-Woman)
+
+[Tech Powers](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Tech-Powers)
