@@ -2,7 +2,9 @@
 <img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/8c67bb9d-503e-4437-8e66-fee68697c50d" />
 
 
-The "Detonation" power is obtained by injecting the Detonation DNA syringe (crafted shapeless: TNT, Redstone Block and an Empty Syringe). An Empty Syringe can draw the power back out. Gaining it unlocks the advancement You know me! I'm practically—.
+The "Detonation" power is obtained by injecting the Detonation DNA syringe (crafted shapeless: TNT, Redstone Block and an Empty Syringe). 
+
+An Empty Syringe can draw the power back out. 
 
 Stats (fully upgraded):
 
