@@ -3,7 +3,7 @@
 
 
 
-The "Wonder Woman" power is obtained by right-clicking the Wonder Woman Totem. It can also be injected from the Wonder Woman DNA syringe.
+The "Amazonian" power is obtained by right-clicking the Wonder Woman Totem. It can also be injected from the Amazonian DNA syringe.
 
 Stats (fully upgraded):
 
