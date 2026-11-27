@@ -19,3 +19,5 @@
 [Amazonian](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Wonder-Woman)
 
 [Tech Powers](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Tech-Powers)
+
+[God Of War](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/God-Of-War)
