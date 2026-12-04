@@ -105,3 +105,5 @@ Unworthy: You can't lift Mjolnir.
 Gaining this power grants the advancement "I AM THE GOD OF WAR!"
 
 An empty syringe can draw this power back out into a God of War DNA syringe.
+
+for 26.1.2:As the Ghost of Sparta, you are unable to die, when you lose all health you instantly go back to full.
