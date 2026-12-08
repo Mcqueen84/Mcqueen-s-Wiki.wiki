@@ -87,3 +87,5 @@
 [Mistletoe Arrow](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Mistletoe-Arrow)
 
 [Kryptonite Spear](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Kryptonite-Spear)
+
+[Batarang(Normal)](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Batarang-(Normal))
