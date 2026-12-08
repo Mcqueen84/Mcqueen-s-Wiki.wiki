@@ -1,5 +1,6 @@
 
-<img width="1536" height="592" alt="image" src="https://github.com/user-attachments/assets/6fc5b469-a55a-49c7-9b4c-03c78bb53053" />
+<img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/202c076e-0216-416a-9fe7-a3e41690c733" />
+
 
 
 A plant that is the only thing able to break The Stranger's curse. Used in The Stranger DNA and Mistletoe Arrows.
