@@ -93,3 +93,5 @@
 [Batarang(Explosive)](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Batarang-(Explosive))
 
 [Batarang(Kryptonite)](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Batarang-(Kryptonite))
+
+[Batarang(Shock)](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Batarang-(Shock))
