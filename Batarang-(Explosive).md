@@ -15,4 +15,4 @@ Special Effect:
 
 Hitting an entity makes it explode instantly.
 
-Sticking into a block starts a fuse of about 2.5 seconds. It beeps, speeding up as it gets close, lights up in the last stretch and then explodes.
+Sticking into a block starts a fuse of about 2.5 seconds. It beeps, and lights up in the last bit of time and then explodes.
