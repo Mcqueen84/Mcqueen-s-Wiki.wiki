@@ -89,3 +89,5 @@
 [Kryptonite Spear](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Kryptonite-Spear)
 
 [Batarang(Normal)](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Batarang-(Normal))
+
+[Batarang(Explosive)](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Batarang-(Explosive))
