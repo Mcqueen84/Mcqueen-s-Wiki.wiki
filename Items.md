@@ -97,3 +97,5 @@
 [Batarang(Shock)](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Batarang-(Shock))
 
 [Batarang(Sonic)](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Batarang-(Sonic))
+
+[Mind Stone](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Mind-Stone)
