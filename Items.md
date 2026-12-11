@@ -99,3 +99,5 @@
 [Batarang(Sonic)](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Batarang-(Sonic))
 
 [Mind Stone](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Mind-Stone)
+
+[Utility Belt](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Utility-Belt)
