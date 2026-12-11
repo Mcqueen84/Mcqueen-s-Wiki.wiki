@@ -1,4 +1,6 @@
 
+<img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/4b8587c4-2106-492f-874b-e3cdc30a2d91" />
+
 
 Recipe (crafting table, shaped):
 
