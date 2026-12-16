@@ -6,15 +6,17 @@ The "Starfire" power is obtained by breaking the Starfire Obtainment block insid
 
 Stats (fully upgraded):
 
-Maximum Health: 32
+Maximum Health: 20 base + 10 + 12 + 12 from the skill tree
 
-Armor Rating: 10
+Armor Rating: 10 base + 3 + 3 from the skill tree, plus up to +14 from solar energy
 
-Maximum Healing: 4 HP/ 1 second
+Armor Toughness: 8 base, plus up to +8 from solar energy
 
-Armor Toughness: 2
+Base Attack Damage: 28 base, plus Enhanced Strength (+4, +8) and up to +9 from solar energy (listed amounts)
 
-Base Attack Damage: 16
+Movement Speed: +0.025 from two upgrades
+
+Maximum Healing / Second: 8 HP / 1 Second (Tamaranean Recovery III)
 
 Fall Resistance: +20
 
