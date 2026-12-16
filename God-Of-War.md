@@ -61,6 +61,11 @@ Runic Heavy Slam - Breath of Thamur with the Leviathan Axe: slam the axe into th
 
 Meteor Slam with a Blade of Chaos in each hand: slam both blades into the ground to erupt a row of fire pillars that ignite enemies and launch them upward. (Hold 0.9 seconds; 5 seconds cooldown)
 
+Elements (Blades of Chaos):
+
+Swap Elements cycles the element the blades carry: Fire of Hades (default), Ice of Poseidon, Lightning of Zeus and Souls of Hades.
+The element changes the slam ability: Souls of the Damned (Souls of Hades), Blizzard (Ice of Poseidon) and Wrath of Zeus (Lightning of Zeus). Each is held for 0.9 seconds and has its own cooldown (20 s, 20 s and 30 s).
+
 
 Related Information:
 
