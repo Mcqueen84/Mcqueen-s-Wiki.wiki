@@ -56,7 +56,7 @@ Lightning Strike (10 levels) - Unlock the ability to call down a lightning strik
 
 Summon Thunderstorm (30 levels) - Unlock the power to call a storm that hunts your enemies.
 
-God Mode (40 levels) - At half a heart, the sky answers. Four times your strength, health and toughness for two minutes. You'll also be able to mine up to diamond level with your empty hands.
+Odin Force (40 levels) - At half a heart, the all father lends you his strength. Four times your strength, health and toughness for two minutes. You'll also be able to mine up to diamond level with your empty hands.
 
 **Related Information:**
 
