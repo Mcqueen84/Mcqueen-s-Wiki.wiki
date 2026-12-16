@@ -23,3 +23,5 @@
 [God Of War](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/God-Of-War)
 
 [The Stranger](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/The-Stranger)
+
+[Thor(GOW)](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Thor(GOW))
