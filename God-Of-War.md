@@ -10,9 +10,9 @@ Maximum Health: 54
 
 Maximum Healing / Second: N / A 
 
-Armor Rating: 0
+Armor Rating: 30
 
-Armor Toughness: 0
+Armor Toughness: 16
 
 Base Attack Damage: 60 (empty hands, all upgrades)
 
@@ -30,39 +30,37 @@ Soulbound - While you have the power the blades come back to you when you die an
 
 Leviathan Axe - 10 attack damage.
 
+Guardian shield
+
 Throw - Right-click to throw the axe. It sticks in blocks the way it landed, freezes water it lands in, and sticks in mobs or players, freezing them in place and dealing freezing damage. Projectile-proof targets aren't affected; the axe bounces off and flies back to you.
 
-Main Abilities:
+Main Abilities: (slot depends on what you hold):
 
-Holding the Blades of Chaos:
+Devastating Punch - A punch that sends whatever it hits flying. (Press; 2 seconds cooldown)
 
-Slot 1: "Fireball" - Hurl a fireball from the blades. If it doesn't hit anything it bursts in a small fiery explosion after about 1½ seconds. This ability has a 0.5 second cooldown.
+Spartan Charge - Dash forward, damaging, knocking back and stunning anything in your way and smashing through weak blocks. (Press; 3 seconds cooldown)
 
-Holding the Leviathan Axe:
+Spartan Rage - For 30 seconds: +40 attack damage, Resistance, Regeneration, +40% movement speed, a higher jump, 8 blocks of punch knockback, a red 
+screen and glowing eyes. You can not hold anything while it lasts. During it you can use Boulder Throw. (Hold 30 seconds; 90 seconds cooldown)
 
-Slot 1: "Frost Beam" - Hold to fire a freezing beam from the axe, holding it in front of you with both hands. Deals 3 damage, slows targets and has a range of 30 blocks.
+Heal - Heal half a heart every 0.6 seconds for 30 seconds. (60 seconds cooldown)
 
-Empty Hands:
+Recall Leviathan Axe - Call the Leviathan Axe back to your hand. (Press; 1 second cooldown)
 
-Slot 1: "Devastating Punch" - A punch that hits for your full attack damage and sends whatever it hits flying. This ability has a 2 second cooldown.
+Boulder Throw - During Spartan Rage, rip a boulder from the ground, lift it overhead and hurl it. (Hold 1.5 seconds; 5 seconds cooldown)
 
-Slot 2: "Spartan Charge" - Dash forward, damaging, knocking back and stunning anything you run into and smashing through weak blocks. This ability has a 3 second cooldown.
+Fireball - With a Blade of Chaos in each hand, press the first ability key to hurl a fireball. (Press; 0.5 second cooldown)
 
-Slot 3: "Spartan Rage" - Kratos hunches and roars, then for 30 seconds your damage is doubled, you gain Resistance II and Regeneration II, your screen tints red, your eyes glow yellow and your punches send targets about 8 blocks. You can't hold anything while it's active. This ability has a 90 second cooldown.
+Chain Throw - With a Blade of Chaos in each hand, right click to throw a blade on its chain. Grapple to blocks or drag enemies to you. (Press; 0.4 second cooldown)
 
-Slot 4: "Heal" - Gain Regeneration III for 30 seconds. This ability has a 60 second cooldown.
+Chaos Whirl - With a Blade of Chaos in each hand, swing both blades around you on their chains. Everything they sweep through takes 8 damage, is set on fire and knocked away. (Press; 4 seconds cooldown)
 
-Slot 5: "Recall Leviathan Axe" - Only appears while the axe is thrown. Calls the axe back to your hand, even after you die. This ability has a 1 second cooldown.
+Frost Beam - With the Leviathan Axe in your main hand, hold the first ability key to fire a freezing beam that slows and damages, and freezes water into ice. (Hold)
 
-Skill Tree:
+Runic Heavy Slam - Breath of Thamur with the Leviathan Axe: slam the axe into the ground to raise a ring of ice spikes that freezes nearby enemies. 
 
-Abilities: Devastating Punch (10 levels), Spartan Charge (15 levels), Heal (20 levels), Spartan Rage (30 levels). Each requires Devastating Punch.
+Meteor Slam with a Blade of Chaos in each hand: slam both blades into the ground to erupt a row of fire pillars that ignite enemies and launch them upward. (Hold 0.9 seconds; 5 seconds cooldown)
 
-Weapons: Chain Throw (8 levels), Fireball (12 levels, requires Chain Throw), Frost Beam (15 levels).
-
-Combat: Godly Strength 1-6 (+8 / +8 / +9 / +10 / +10 / +10 attack damage; 5 / 10 / 12 / 14 / 16 / 18 levels).
-
-Passive: Spartan Vitality 1-5 (+6 / +6 / +7 / +7 / +8 max health; 8 / 11 / 14 / 18 / 22 levels).
 
 Related Information:
 
@@ -105,5 +103,3 @@ Unworthy: You can't lift Mjolnir.
 Gaining this power grants the advancement "I AM THE GOD OF WAR!"
 
 An empty syringe can draw this power back out into a God of War DNA syringe.
-
-for 26.1.2:As the Ghost of Sparta, you are unable to die, when you lose all health you instantly go back to full.
