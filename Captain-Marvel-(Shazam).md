@@ -56,6 +56,8 @@ SHAZAM! (30 levels) - Call down the lightning around you. It leaves you mortal f
 
 Divine Transport - Press the key to mark a block, when pressed again you will be teleported there in a bolt of lightning
 
+Rock of Eternity - takes you to the rock of eternity, using it again takes you back.
+
 **Related Information:**
 Type Or say(if you have simplevc installed) "Shazam" to transform.
 
