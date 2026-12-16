@@ -58,6 +58,8 @@ Summon Thunderstorm (30 levels) - Unlock the power to call a storm that hunts yo
 
 Odin Force (40 levels) - At half a heart, the all father lends you his strength. Four times your strength, health and toughness for two minutes. You'll also be able to mine up to diamond level with your empty hands.
 
+Bifrost-The Bifrost will take you and any players within 2 blocks to Asgard, using the ability again will take you back.
+
 **Related Information:**
 
 **This power replaces any other power you have; only one power can be held at a time.**
