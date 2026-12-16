@@ -48,6 +48,8 @@ Green Heat Vision (20 levels) - Fire beams of green solar energy from your eyes,
 
 Supernova (30 levels) - Expend all stored solar energy in a devastating 20x20x20 explosion that blinds and disorients nearby entities.
 
+Color Picker: Choose the colour of your starbolts/flight trail and glowing eyes. Pick a colour from the menu and it applies to your Tamaranean energy effects.
+
 **Related Information:**
 
 **This power replaces any other power you have; only one power can be held at a time.**
