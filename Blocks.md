@@ -9,3 +9,5 @@
 [Kryptonite Block](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Kryptonite-Block)
 
 [Nth Metal Ore](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Nth-Metal-Ore)
+
+[Red sun lamp](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Red-Sun-Lamp)
