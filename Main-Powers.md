@@ -25,3 +25,5 @@
 [The Stranger](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/The-Stranger)
 
 [Thor(GOW)](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Thor(GOW))
+
+[DOOM](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Doctor-Doom)
