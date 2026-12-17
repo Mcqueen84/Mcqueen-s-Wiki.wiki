@@ -103,3 +103,5 @@
 [Utility Belt](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Utility-Belt)
 
 [Idunn Apple](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Idunn-Apple)
+
+[Doom's Mask](https://github.com/Mcqueen84/Mcqueen-s-Wiki/wiki/Doom's-Mask)
