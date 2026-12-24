@@ -85,3 +85,5 @@ Can mine blocks with bare hands
 Black Adam is the only power unable to lift Mjolnir
 
 Energy bars: Thunder Energy (max 400)
+
+saying Lend me the strength of the All-Fathers, so that I may fight once more in chat or vc activates the odin force
